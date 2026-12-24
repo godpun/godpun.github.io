@@ -256,9 +256,74 @@ const salmos = [
         texto: "Lo que hoy siembras con lágrimas puede convertirse mañana en una cosecha de alegría.",
         referencia: "Salmo 126:5"
     }
+,
 
+    {"titulo":"Salmo 3","texto":"Cuando sientas que el mundo te pesa, recuerda que Dios es quien puede levantarte.","referencia":"Salmo 3:3"},
+    {"titulo":"Salmo 6","texto":"Tus oraciones no pasan inadvertidas; puedes acercarte a Dios con sinceridad.","referencia":"Salmo 6:9"},
+    {"titulo":"Salmo 8","texto":"Contempla la inmensidad de la creación y recuerda que, aun así, Dios cuida de ti.","referencia":"Salmo 8:3-4"},
+    {"titulo":"Salmo 9","texto":"En medio de las dificultades, puedes encontrar refugio al confiar en Dios.","referencia":"Salmo 9:9-10"},
+    {"titulo":"Salmo 10","texto":"Dios escucha al humilde y puede dar firmeza al corazón cansado.","referencia":"Salmo 10:17"},
+    {"titulo":"Salmo 11","texto":"Sigue haciendo lo correcto, incluso cuando nadie más esté mirando.","referencia":"Salmo 11:7"},
+    {"titulo":"Salmo 13","texto":"Aun en los días de incertidumbre, puedes confiar en el amor de Dios.","referencia":"Salmo 13:5"},
+    {"titulo":"Salmo 15","texto":"Que tu manera de vivir refleje honestidad, justicia y verdad.","referencia":"Salmo 15:1-2"},
+    {"titulo":"Salmo 17","texto":"Pide a Dios que te cuide de cerca, como algo de un valor inmenso.","referencia":"Salmo 17:8"},
+    {"titulo":"Salmo 20","texto":"Que los anhelos de tu corazón encuentren dirección bajo la voluntad de Dios.","referencia":"Salmo 20:4"},
+    {"titulo":"Salmo 21","texto":"La confianza en la misericordia de Dios puede darte estabilidad en tiempos de cambio.","referencia":"Salmo 21:7"},
+    {"titulo":"Salmo 22","texto":"Dios no desprecia el sufrimiento; puedes acudir a Él desde tu dolor.","referencia":"Salmo 22:24"},
+    {"titulo":"Salmo 24","texto":"Todo lo que nos rodea pertenece a Dios. Recibe este día con gratitud.","referencia":"Salmo 24:1"},
+    {"titulo":"Salmo 26","texto":"Mantén presente la bondad de Dios y procura caminar con verdad.","referencia":"Salmo 26:3"},
+    {"titulo":"Salmo 28","texto":"Cuando depositas tu confianza en Dios, también puedes encontrar motivos para agradecer.","referencia":"Salmo 28:7"},
+    {"titulo":"Salmo 29","texto":"Que Dios renueve tus fuerzas y te conceda paz para seguir adelante.","referencia":"Salmo 29:11"},
+    {"titulo":"Salmo 30","texto":"Una noche difícil no significa que toda tu historia será tristeza.","referencia":"Salmo 30:5"},
+    {"titulo":"Salmo 36","texto":"En Dios está la fuente de la vida; busca en Él la luz para tu camino.","referencia":"Salmo 36:9"},
+    {"titulo":"Salmo 38","texto":"Puedes esperar en Dios incluso cuando todavía no encuentras las respuestas.","referencia":"Salmo 38:15"},
+    {"titulo":"Salmo 39","texto":"Cuando todo parece incierto, vuelve a poner tu esperanza en Dios.","referencia":"Salmo 39:7"},
+    {"titulo":"Salmo 43","texto":"Pide a Dios luz y verdad para orientar cada paso que des.","referencia":"Salmo 43:3"},
+    {"titulo":"Salmo 44","texto":"Haz una pausa para agradecer a Dios por lo que ha hecho.","referencia":"Salmo 44:8"},
+    {"titulo":"Salmo 47","texto":"Reconoce la grandeza de Dios y alábalo con un corazón consciente.","referencia":"Salmo 47:7"},
+    {"titulo":"Salmo 48","texto":"La dirección de Dios no se limita a una temporada; confía en Él durante tu camino.","referencia":"Salmo 48:14"},
+    {"titulo":"Salmo 50","texto":"En tus momentos de angustia, no olvides que puedes clamar a Dios.","referencia":"Salmo 50:15"},
+    {"titulo":"Salmo 51","texto":"Cada día es una oportunidad para pedir un corazón limpio y un espíritu renovado.","referencia":"Salmo 51:10"},
+    {"titulo":"Salmo 52","texto":"Permanece arraigado en la confianza en el amor de Dios.","referencia":"Salmo 52:8"},
+    {"titulo":"Salmo 54","texto":"No tienes que encontrar toda tu fuerza dentro de ti; Dios puede sostenerte.","referencia":"Salmo 54:4"},
+    {"titulo":"Salmo 56","texto":"Cuando aparezca el miedo, elige volver tu confianza hacia Dios.","referencia":"Salmo 56:3-4"},
+    {"titulo":"Salmo 57","texto":"Busca refugio en Dios mientras atraviesas la tormenta.","referencia":"Salmo 57:1"},
+    {"titulo":"Salmo 59","texto":"Que la gratitud por la misericordia de Dios sea parte de tu manera de comenzar la mañana.","referencia":"Salmo 59:16"},
+    {"titulo":"Salmo 67","texto":"Que la bondad de Dios ilumine tu vida y también alcance a quienes te rodean.","referencia":"Salmo 67:1"},
+    {"titulo":"Salmo 68","texto":"Recuerda la ayuda que Dios te ofrece en el peso de lo cotidiano.","referencia":"Salmo 68:19"},
+    {"titulo":"Salmo 69","texto":"Incluso en días complicados, puedes encontrar espacio para la gratitud y la alabanza.","referencia":"Salmo 69:30"},
+    {"titulo":"Salmo 70","texto":"Que tu búsqueda de Dios sea también una fuente de alegría.","referencia":"Salmo 70:4"},
+    {"titulo":"Salmo 77","texto":"Recuerda las obras de Dios cuando necesites renovar tu esperanza.","referencia":"Salmo 77:11-12"},
+    {"titulo":"Salmo 85","texto":"Que la bondad, la fidelidad, la justicia y la paz orienten tus decisiones.","referencia":"Salmo 85:10"},
+    {"titulo":"Salmo 92","texto":"Comienza el día agradeciendo el amor de Dios y termina recordando su fidelidad.","referencia":"Salmo 92:1-2"},
+    {"titulo":"Salmo 94","texto":"Cuando tus pensamientos te agobien, busca consuelo en Dios.","referencia":"Salmo 94:19"}
 ];
 
+
+// Historial por navegador: todos los mensajes antes de repetir.
+// Se conserva también el último para evitar repeticiones al reiniciar el ciclo.
+const claveHistorial = "godpun.salmos.v1";
+let historial = { vistos: [], ultimo: null };
+try {
+    const guardado = JSON.parse(localStorage.getItem(claveHistorial) || "null");
+    if (guardado && Array.isArray(guardado.vistos)) {
+        historial = { vistos: guardado.vistos, ultimo: guardado.ultimo || null };
+    }
+} catch (_) {}
+
+function elegirSalmo() {
+    let candidatos = salmos.filter(s => !historial.vistos.includes(s.referencia));
+    if (!candidatos.length) {
+        historial.vistos = [];
+        candidatos = salmos.filter(s => s.referencia !== historial.ultimo);
+        if (!candidatos.length) candidatos = salmos;
+    }
+    const elegido = candidatos[Math.floor(Math.random() * candidatos.length)];
+    historial.vistos.push(elegido.referencia);
+    historial.ultimo = elegido.referencia;
+    try { localStorage.setItem(claveHistorial, JSON.stringify(historial)); } catch (_) {}
+    return elegido;
+}
 
 // ===========================
 // DESCUBRIR MENSAJE
@@ -271,11 +336,9 @@ messageButton.addEventListener("click", function () {
     // ELEGIR SALMO ALEATORIO
     // ===========================
 
-    const indiceAleatorio =
-        Math.floor(Math.random() * salmos.length);
-
-    const salmoActual =
-        salmos[indiceAleatorio];
+    if (messageButton.disabled) return;
+    messageButton.disabled = true;
+    const salmoActual = elegirSalmo();
 
 
 
@@ -292,7 +355,7 @@ messageButton.addEventListener("click", function () {
 
 
     document.querySelector(".salmo-reference").textContent =
-        salmoActual.referencia;
+        (salmoActual.texto.startsWith("“") ? "Fragmento · " : "Reflexión inspirada en ") + salmoActual.referencia;
 
 
 
