@@ -21,7 +21,7 @@
     <!-- Google Analytics -->
     <!-- CONSERVA AQUÍ TU CÓDIGO ACTUAL DE GOOGLE ANALYTICS -->
 
-    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="style.css?v=20261223-3">
 
 </head>
 
@@ -40,7 +40,7 @@
         </div>
 
 
-        <h1>
+        <h1 tabindex="-1">
             Hay un mensaje esperándote.
         </h1>
 
@@ -62,7 +62,7 @@
          SEGUNDA TARJETA
     ============================ -->
 
-    <div class="salmo-card" id="salmoCard" aria-live="polite">
+    <div class="salmo-card" id="salmoCard" hidden>
 
         <div class="logo">
             <img src="god-pun-logo.png" alt="God Pun">
@@ -72,7 +72,7 @@
         <div class="salmo-line"></div>
 
 
-        <h2>
+        <h2 tabindex="-1">
             Salmo 23
         </h2>
 
@@ -96,6 +96,8 @@
             by Juliana Quintero
         </p>
 
+        <button type="button" id="continueButton" class="continue-button">Continuar</button>
+
     </div>
 
 
@@ -105,7 +107,7 @@
          INSTAGRAM
     ============================ -->
 
-    <div class="instagram-card">
+    <div class="instagram-card" id="closingCard" hidden>
 
         <div class="instagram-label">
             UN DETALLE MÁS
@@ -118,13 +120,11 @@
 
 
         <p>
-            Descubre más de God Pun y acompáñanos en lo que sigue.
+            Gracias por hacer una pausa con nosotros. Si quieres conocer más de God Pun, te esperamos.
         </p>
 
 
-        <div class="instagram-user">
-            @godpun.co
-        </div>
+        <a href="https://godpun.github.io/godpun-web/" class="catalog-button">Conoce God Pun</a>
 
 
         <a
@@ -134,8 +134,9 @@
             class="instagram-button"
             id="instagramButton"
         >
-            IR A INSTAGRAM →
+            Instagram · @godpun.co
         </a>
+        <button type="button" id="backButton" class="back-button">Volver a mi mensaje</button>
 
     </div>
 
@@ -159,7 +160,7 @@
 
 
 
-    <script src="script.js?v=20261223-2"></script>
+    <script src="script.js?v=20261223-3"></script>
 
 </body>
 

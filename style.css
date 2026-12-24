@@ -645,3 +645,34 @@ button:hover {
 
     transform: translateY(-2px);
 }
+
+/* Experiencia de una tarjeta a la vez, pensada para escanear desde el celular. */
+[hidden] { display: none !important; }
+body { min-height: 100svh; padding: 24px 14px; justify-content: safe center; }
+.card, .salmo-card, .instagram-card { width: min(100%, 370px); max-width: 370px; padding: 30px 26px; border-radius: 22px; }
+.salmo-card:not([hidden]), .instagram-card:not([hidden]) { display: flex; opacity: 1; transform: none; margin-top: 0; }
+.is-active { animation: appearCard .35s ease both; }
+.logo { width: 140px; height: 122px; margin-bottom: 14px; overflow: hidden; }
+.logo img { width: 190px; height: auto; max-width: none; flex-shrink: 0; object-fit: contain; }
+.card h1 { margin-bottom: 16px; }
+.card p { margin-bottom: 26px; }
+button, .instagram-button, .catalog-button { width: 100%; max-width: 280px; height: auto; min-height: 48px; padding: 12px 14px; border-radius: 24px; }
+button, .catalog-button { background: #82693b; color: #fff; }
+button:hover, .catalog-button:hover { background: #6c562f; transform: none; }
+.salmo-line { margin-top: 8px; }
+.salmo-card h2 { margin-top: 16px; }
+.salmo-text { margin-top: 14px; font-size: 23px; line-height: 1.5; color: #39342e; }
+.salmo-reference { color: #82693b; margin-top: 14px; letter-spacing: .7px; }
+.salmo-closing { margin-top: 20px; color: #756c60; font-size: 13px; }
+.author-signature { font-size: 13px; color: #756c60; margin-top: 12px; }
+.continue-button { margin-top: 24px; }
+.instagram-label { color: #82693b; font-size: 11px; margin-bottom: 18px; }
+.instagram-card h2 { max-width: 290px; }
+.catalog-button { display: flex; align-items: center; justify-content: center; text-decoration: none; font-weight: 500; margin-bottom: 10px; }
+.instagram-button { color: #82693b; background: transparent; border: 1px solid #ad9368; letter-spacing: 0; }
+.instagram-button:hover { color: #6c562f; background: #f5f0e9; transform: none; }
+.back-button { font-size: 13px; color: #756c60; background: transparent; margin-top: 12px; min-height: 44px; }
+.back-button:hover { color: #282521; background: #f5f0e9; }
+.site-footer { max-width: 100%; margin-top: 16px; color: #756c60; }
+:focus-visible { outline: 2px solid #82693b; outline-offset: 4px; }
+@media(prefers-reduced-motion: reduce) { *, .is-active { animation: none !important; transition: none !important; } }

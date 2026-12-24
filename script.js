@@ -325,148 +325,38 @@ function elegirSalmo() {
     return elegido;
 }
 
-// ===========================
-// DESCUBRIR MENSAJE
-// ===========================
+// Una tarjeta a la vez; la lectura del salmo nunca se interrumpe.
+const continueButton = document.getElementById("continueButton");
+const backButton = document.getElementById("backButton");
+
+function mostrarTarjeta(tarjeta) {
+    [welcomeCard, salmoCard, instagramCard].forEach(card => {
+        card.hidden = card !== tarjeta;
+        card.classList.remove("is-active");
+    });
+    tarjeta.classList.add("is-active");
+    window.scrollTo(0, 0);
+    tarjeta.querySelector("h1, h2")?.focus({preventScroll: true});
+}
 
 messageButton.addEventListener("click", function () {
-
-
-    // ===========================
-    // ELEGIR SALMO ALEATORIO
-    // ===========================
-
     if (messageButton.disabled) return;
     messageButton.disabled = true;
     const salmoActual = elegirSalmo();
-
-
-
-    // ===========================
-    // MOSTRAR SALMO
-    // ===========================
-
-    document.querySelector(".salmo-card h2").textContent =
-        salmoActual.titulo;
-
-
-    document.querySelector(".salmo-text").textContent =
-        salmoActual.texto;
-
-
-    document.querySelector(".salmo-reference").textContent =
+    salmoCard.querySelector("h2").textContent = salmoActual.titulo;
+    salmoCard.querySelector(".salmo-text").textContent = salmoActual.texto;
+    salmoCard.querySelector(".salmo-reference").textContent =
         (salmoActual.texto.startsWith("“") ? "Fragmento · " : "Reflexión inspirada en ") + salmoActual.referencia;
-
-
-
-    // ===========================
-    // GOOGLE ANALYTICS
-    // ===========================
-
     if (typeof gtag === "function") {
-
-        gtag("event", "descubrir_mensaje", {
-
-            salmo: salmoActual.titulo
-
-        });
-
+        gtag("event", "descubrir_mensaje", {salmo: salmoActual.titulo});
     }
-
-
-
-    // ===========================
-    // PRIMERA TARJETA DESAPARECE
-    // ===========================
-
-    welcomeCard.style.opacity = "0";
-
-
-    setTimeout(function () {
-
-
-        welcomeCard.style.display = "none";
-
-
-
-        // ===========================
-        // SEGUNDA TARJETA APARECE
-        // ===========================
-
-        salmoCard.style.display = "flex";
-
-        salmoCard.style.opacity = "0";
-
-        salmoCard.style.transform =
-            "translateY(15px)";
-
-
-        setTimeout(function () {
-
-            salmoCard.style.opacity = "1";
-
-            salmoCard.style.transform =
-                "translateY(0)";
-
-        }, 50);
-
-
-
-        // ===========================
-        // TERCERA TARJETA
-        // ===========================
-
-        setTimeout(function () {
-
-
-            instagramCard.style.display = "flex";
-
-            instagramCard.style.opacity = "0";
-
-            instagramCard.style.transform =
-                "translateY(18px)";
-
-
-            setTimeout(function () {
-
-
-                instagramCard.style.opacity = "1";
-
-                instagramCard.style.transform =
-                    "translateY(0)";
-
-
-            }, 50);
-
-
-        }, 900);
-
-
-    }, 600);
-
+    mostrarTarjeta(salmoCard);
 });
 
-
-
-// ===========================
-// CLIC EN INSTAGRAM
-// ===========================
-
+continueButton.addEventListener("click", () => mostrarTarjeta(instagramCard));
+backButton.addEventListener("click", () => mostrarTarjeta(salmoCard));
 instagramButton.addEventListener("click", function () {
-
-
     if (typeof gtag === "function") {
-
-
-        gtag("event", "instagram_click", {
-
-            salmo: document.querySelector(
-                ".salmo-card h2"
-            ).textContent
-
-        });
-
-
+        gtag("event", "instagram_click", {salmo: salmoCard.querySelector("h2").textContent});
     }
-
 });
